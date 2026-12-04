@@ -128,9 +128,8 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | 21 | Custom Boxes World | [customboxesworld.co.uk](https://customboxesworld.co.uk/) |
 | 22 | Sharp Custom Boxes | [sharpcustomboxes.com](https://sharpcustomboxes.com/) |
 | 23 | Khagga Tourism | [khaggatourism.com](https://khaggatourism.com/) |
-| 24 | Vibrant Sensi Growers | — |
-
-*Detailed case studies and results will be added as they are documented.*
+| 24 | Vibrant Sensi Growers | [vibrantsensigrowers.com](https://www.vibrantsensigrowers.com/) |
+| 25 | Tech Bridge Consultancy | [techbridgeconsultancy.com](https://techbridgeconsultancy.com/) |
 
 ## Experience
 
