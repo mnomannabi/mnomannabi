@@ -1,11 +1,11 @@
 # Muhammad Noman
 ### Performance Marketing Specialist | Digital Marketing Expert
 
-Helping businesses grow through Google Ads, Meta Ads, SEO, and data-driven performance marketing.
+I'm a Digital Marketing & Performance Marketing Specialist with 5+ years of experience helping businesses grow through Google Ads, Meta Ads, SEO, and data-driven marketing strategies.
 
-I'm a Digital Marketing Specialist with 5+ years of experience in managing digital marketing campaigns, generating qualified leads, improving conversions, and scaling online businesses.
+I specialize in paid advertising, lead generation, conversion optimization, campaign analytics, and business growth.
 
-My focus is on building marketing strategies that connect business goals with measurable results.
+I'm passionate about leveraging marketing technology, AI-powered tools, automation, and actionable data to improve campaign performance, maximize ROI, and drive measurable business results.
 
 ---
 
@@ -174,8 +174,11 @@ Led paid media and full-funnel performance marketing for international clients a
 | Develop Customer Loyalty Online | Coursera | Sep 2025 |
 | AI Career Accelerator Certification | Coursera | Sep 2025 |
 | Marketing Analytics and Measurement | Coursera | Sep 2025 |
-| WordPress | PNY Trainings | — |
-| UI/UX | PNY Trainings | — |
+| WordPress | PNY Trainings | January 2024 |
+| UI/UX | PNY Trainings |January 2025 |
+| Digital Marketing | Corvit Systems |January 2020 |
+| Seo Search engine optimization | Corvit Systems | April 2020 |
+| Google Certifications | Google | January 2022 |
 
 ---
 
@@ -204,7 +207,7 @@ Led paid media and full-funnel performance marketing for international clients a
 
 ## Let's Connect
 
-I am open to international freelance projects, remote opportunities, and full-time positions.
+I'm open to international freelance projects, remote opportunities, and full-time positions.
 
 - **LinkedIn:** [Muhammad Noman](https://www.linkedin.com/in/muhammad-nomann/)
 - **GitHub:** [mnomannabi](https://github.com/mnomannabi)
