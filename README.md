@@ -114,7 +114,7 @@ My focus is on building marketing strategies that connect business goals with me
 | # | Project / Business | Website |
 |---|---|---|
 | 9 | Addison & Khan Solicitors | [addisonkhansolicitors.co.uk](https://addisonkhansolicitors.co.uk/) |
-| 10 | Tarka Karahi and Kabab House | — |
+| 10 | Tarka Karahi and Kabab House | [tarkakarahiandkababhouse.com](https://tarkakarahiandkababhouse.com/) |
 | 11 | Takmeel | [takmeel.pk](https://takmeel.pk/) |
 | 12 | Elsykkel | [elsykkel.no](https://elsykkel.no/) |
 | 13 | Global Background | [globalbackground.ca](https://globalbackground.ca/) |
