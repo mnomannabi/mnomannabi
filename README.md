@@ -132,6 +132,53 @@ My focus is on building marketing strategies that connect business goals with me
 
 *Detailed case studies and results will be added as they are documented.*
 
+## Experience
+
+| Role | Company | Dates | Location |
+|---|---|---|---|
+| Digital Marketing Specialist | Pinnacloid | Oct 2026 – Present | Lahore, Pakistan · On-site |
+| Digital Marketing Executive | Tech Bridge Consultancy | Aug 2024 – Nov 2026 | Lahore, Pakistan · On-site |
+| Digital Marketing Executive | 14k Business Solutions LLC | Jul 2024 – May 2025 | United States · Remote |
+| SEO & Digital Marketing Executive | Sysvoy | Jan 2024 – Aug 2024 | — |
+| Search Engine Optimization Specialist | iRecruit Tech | Sep 2022 – Oct 2023 | — |
+| Digital Marketing Executive | 7 KINGS CODE | Feb 2022 – Aug 2023 | Coral Springs, FL, United States · Hybrid |
+
+**Tech Bridge Consultancy — highlights**
+
+Led paid media and full-funnel performance marketing for international clients across the US, UK, Canada, and Norway.
+
+- Planned, launched, and scaled Google Ads campaigns — Search, Display, Shopping, Performance Max, and YouTube
+- Built and optimized Meta Ads campaigns for lead generation and eCommerce, including audience testing, creative iteration, and retargeting funnels
+- Implemented end-to-end measurement: GA4, Google Tag Manager, enhanced conversions, and offline conversion imports
+- Ran conversion rate optimization on landing pages — A/B testing copy, layout, and form design
+- Delivered SEO alongside paid: technical audits, on-page optimization, local SEO, and content strategy
+- Managed client relationships end to end — strategy, monthly reporting, and quarterly roadmaps
+
+---
+
+## Education
+
+- **University of Okara** — Bachelor of Science, 2017 – 2021
+
+---
+
+## Licenses & Certifications
+
+| Certification | Issuer | Issued |
+|---|---|---|
+| Performance Marketing and MultiChannel Campaign Optimization | Coursera | Sep 2026 |
+| Google Ads for Beginners | Coursera | Sep 2026 |
+| AI Fundamentals | Google | Sep 2026 |
+| AI for Brainstorming and Planning | Google | Sep 2026 |
+| Professional Diploma in Digital Marketing | Coursera | Sep 2025 |
+| Develop Customer Loyalty Online | Coursera | Sep 2025 |
+| AI Career Accelerator Certification | Coursera | Sep 2025 |
+| Marketing Analytics and Measurement | Coursera | Sep 2025 |
+| WordPress | PNY Trainings | — |
+| UI/UX | PNY Trainings | — |
+
+---
+
 ## Tools & Platforms
 
 - Google Ads
