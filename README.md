@@ -130,6 +130,7 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | 23 | Khagga Tourism | [khaggatourism.com](https://khaggatourism.com/) |
 | 24 | Vibrant Sensi Growers | [vibrantsensigrowers.com](https://www.vibrantsensigrowers.com/) |
 | 25 | Tech Bridge Consultancy | [techbridgeconsultancy.com](https://techbridgeconsultancy.com/) |
+| 26 | 14K Business Solutions | [14kbsol.com](https://14kbsol.com/) |
 
 ## Experience
 
