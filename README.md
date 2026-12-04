@@ -6,20 +6,6 @@ I'm a Digital Marketing & Performance Marketing Specialist with 5+ years of expe
 I specialize in paid advertising, lead generation, conversion optimization, campaign analytics, and business growth.
 
 I'm passionate about leveraging marketing technology, AI-powered tools, automation, and actionable data to improve campaign performance, maximize ROI, and drive measurable business results.
-
-**My expertise includes:
-**
-Google Ads & PPC Management
-Meta Ads & Social Media Advertising
-Search Engine Optimization (SEO)
-Google Analytics & Marketing Analytics
-Lead Generation & Conversion Optimization
-Digital Marketing Strategy
-Campaign Tracking & Performance Reporting
-E-commerce Marketing & Business Growth
-
-I'm passionate about combining marketing, technology, and data to develop scalable strategies that deliver measurable business results.
-
 ---
 
 ## Core Expertise
