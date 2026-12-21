@@ -40,6 +40,8 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 
 | Client | Platform | Period | Key results | Screenshots |
 |---|---|---|---|---|
+| Little Tooth | Meta Ads (PKR) | 21 Nov to 20 Dec 2026 | Top campaign: Rs 15,997.31 spend, 944 link clicks, 10 purchases | [Section A](#4-little-tooth) |
+| Little Tooth | Shopify orders | Last 30 days | 27 orders, 44 items, 21 fulfilled | [Section A](#4-little-tooth) |
 | Pest Troopers | Meta Ads | Jan 1 to Sep 16, 2026 | $824.81 spend, 45,038 impressions, 22,486 reach; top campaign: 19 conversations at $11.61 | [Section C](#c-meta-ads-results) |
 | Pest Troopers | Meta Ads, top campaign | Sep 2026 | 15 conversations at $9.92 each, $148.74 spent | [Section C](#c-meta-ads-results) |
 | Pest Troopers | Google Ads | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section D](#d-google-ads-results) |
@@ -48,7 +50,7 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-meta-ads-results) |
 | Veritas Consulting Services | Meta Ads account (multi-business) | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-meta-ads-results) |
 
-Meta Ads screenshots are in Section C and Google Ads screenshots are in Section D. Screenshot count: 18 platform screens are in the Meta and Google sections, plus 5 materials in Section E. Duplicate captures were removed. Designed graphics and typed tables are shown separately in Section E and are not counted in the results above.
+Meta Ads screenshots are in Section C and Google Ads screenshots are in Section D. Screenshot count: 18 ad-platform screens are in Sections C and D, 4 Little Tooth screens (Meta, Shopify, Clarity, GTM) are in Section A, and 5 materials are in Section E. Duplicate captures were removed. Designed graphics and typed tables are shown separately in Section E and are not counted in the results above.
 
 ### A. Detailed Projects & Client Accounts
 
@@ -95,6 +97,17 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 - Pixel and Purchase event tracking
 - Shopify catalog and domain troubleshooting
 - Microsoft Clarity integration
+
+**Results (last 30 days, 21 Nov to 20 Dec 2026, unless noted)**
+
+- **Meta Ads:** top active campaign LT_SALES_1212_PK_DEC26 spent Rs 15,997.31 with 16,324 impressions, 944 link clicks, 10 purchases and 74 adds to cart. LT_SALES_PURCHASE_LAHORE_WINTER spent Rs 20,984.35 with 23,689 impressions, 1,064 link clicks, 7 purchases and 86 adds to cart.
+- **Shopify orders (30 days):** 27 orders, 44 items ordered, 21 orders fulfilled and 7 orders delivered. Customer names are blurred.
+- **Microsoft Clarity (19 to 21 Dec 2026):** 283 sessions after 106 bot sessions were excluded, 244 unique users, 2.19 pages per session, 51.68% average scroll depth and 4.24% dead clicks. Rage clicks were 0%.
+- **Google Tag Manager (littletooth.pk, container GTM-57K37WPB):** Version 20 is live (published 6 Nov 2026) with 13 tags, 9 triggers and 13 variables. Meta purchase events are handled by the Shopify app, and the GTM Meta pixel template was paused.
+
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Meta Ads campaigns, last 30 days (account name blurred)</b></sub><br/><img src="images/littletooth/meta-ads-littletooth-last-30-days.jpeg" alt="Meta Ads campaigns, last 30 days (account name blurred)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Shopify orders, last 30 days (customer names blurred)</b></sub><br/><img src="images/littletooth/shopify-orders-last-30-days.jpeg" alt="Shopify orders, last 30 days (customer names blurred)" width="100%"/></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Microsoft Clarity dashboard, 19 to 21 Dec 2026</b></sub><br/><img src="images/littletooth/microsoft-clarity-dashboard-dec-2026.jpeg" alt="Microsoft Clarity dashboard, 19 to 21 Dec 2026" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Tag Manager version history (account email blurred)</b></sub><br/><img src="images/littletooth/google-tag-manager-versions.jpeg" alt="Google Tag Manager version history (account email blurred)" width="100%"/></td></tr></table>
 
 #### 5. Pinnacloid Institute
 **Website:** [pinnacloidinstitute.com](https://pinnacloidinstitute.com/)
