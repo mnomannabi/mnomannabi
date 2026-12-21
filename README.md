@@ -96,12 +96,15 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 
 #### 3. GTA Pest Solutions
 
+- Google Business Profile Management: Complete and optimise Google Business Profile listings, including business information, services, categories, photos, and reviews.
+
+- Social Media & Content Creation: Create and manage social media platforms, develop engaging content, and publish daily posts across all platforms.
+
+- Local SEO Strategy: Implement local SEO strategies, optimise location-based keywords, improve local search visibility,  manage citations, and increase leads through Google Local Search.
 - Google Local Services Ads
 - Performance Max
 - Local lead generation
 - Campaign performance optimization
-
-**Recorded campaign metrics:** CTR 1.88% · CPC CA$1.25 · CPM CA$23.54
 
 #### 4. Little Tooth
 **Website:** [littletooth.pk](https://littletooth.pk/)
