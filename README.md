@@ -191,7 +191,7 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 - **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
 - **Meta Ads, top campaign, Jan 1 to Sep 16, 2026:** 19 messaging conversations at $11.61 each, $220.58 spent, 10,540 impressions, 5,862 reach
 - **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent, 6,318 impressions, 3,653 reach
-- **Meta Ads, Aug 11 to Sep 11, 2026:** $752.97 total spend across 6 campaigns, 40,816 impressions, 20,907 reach; 2 campaigns had messaging results (15 and 14 conversations), and the other campaigns were off
+- **Meta Ads, Aug 11 to Sep 11, 2026:** $752.97 total spend across 6 campaigns, 40,816 impressions, 20,907 reach; one campaign was active (15 messaging conversations); the other campaigns were off and had 3 to 31 results each
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub><br/><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Ads summary, July 2026</b></sub><br/><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/></td></tr></table>
 
