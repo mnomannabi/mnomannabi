@@ -244,6 +244,10 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads, Jun to Aug 2026 (customer details blurred)</b></sub><br/><img src="images/pest-troopers/leads-jun-aug-customer-blurred.jpg" alt="Google Local Services leads, Jun to Aug 2026 (customer details blurred)" width="100%"/></td><td></td></tr></table>
 
+#### Pest Troopers: Google Business Profile
+
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Business Profile for Pest Troopers: 0 leads in previous 7 days, 13 job types, service areas and business hours</b></sub><br/><img src="images/pest-troopers/google-business-profile-pest-troopers.jpg" alt="Google Business Profile for Pest Troopers: 0 leads in previous 7 days, 13 job types, service areas and business hours" width="100%"/></td><td></td></tr></table>
+
 #### 4K Pest Control (Local Services Ads)
 **Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
 
