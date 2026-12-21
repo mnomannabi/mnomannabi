@@ -48,6 +48,18 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 - WhatsApp lead form optimization
 - Campaign budget and location optimization
 
+**Results (screenshots below)**
+
+- **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
+- **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
+- **Google Local Services:** lead inbox with job type, location, lead type and charge status (customer details removed).
+
+![Meta Ads campaigns, Jan to Sep 2026](images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg)
+
+![Google Ads summary, July 2026](images/pest-troopers/google-ads-summary-jul-2026.jpeg)
+
+![Google Local Services leads by job type](images/pest-troopers/google-local-services-leads-by-job-type.jpeg)
+
 #### 2. 4K Pest Control
 **Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
 
