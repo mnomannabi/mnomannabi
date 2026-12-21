@@ -59,6 +59,10 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-top-campaign-snapshot-sep-2026.jpeg" alt="Meta Ads top campaign snapshot, Sep 2026" width="100%"/><br/><sub><b>Meta Ads top campaign snapshot, Sep 2026</b></sub></td></tr></table>
 
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-03.jpeg" alt="Google Local Services lead inbox (1 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox (1 of 3, customer info blurred)</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-15.jpeg" alt="Google Local Services leads (2 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services leads (2 of 3, customer info blurred)</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-08.jpeg" alt="Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)</b></sub></td><td></td></tr></table>
+
 <table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/><br/><sub><b>Google Local Services lead details (customer info blurred)</b></sub></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/><br/><sub><b>Google Local Services leads by job type</b></sub></td></tr></table>
