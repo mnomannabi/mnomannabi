@@ -58,7 +58,7 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-meta-ads-results) |
 | Veritas Consulting Services | Meta Ads account (multi-business) | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-meta-ads-results) |
 
-Meta Ads screenshots are in Section C and Google Ads screenshots are in Section D. Screenshot count: 18 ad-platform screens are in Sections C and D, 4 Little Tooth screens (Meta, Shopify, Clarity, GTM) are in Section A, and 5 materials are in Section E. Duplicate captures were removed. Designed graphics and typed tables are shown separately in Section E and are not counted in the results above.
+Meta Ads screenshots are in Section C and Google Ads screenshots are in Section D. Screenshot count: 18 ad-platform screens are in Sections C and D, 4 Little Tooth screens (Meta, Shopify, Clarity, GTM) are in Section A, and 1 material is in Section E. Duplicate captures were removed. Designed graphics and typed tables are shown separately in Section E and are not counted in the results above.
 
 ### A. Detailed Projects & Client Accounts
 
@@ -238,10 +238,6 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 ### E. Other Materials (not platform exports)
 
 These are designed graphics and typed tables, not Ads Manager exports. Their figures do not reconcile with each other or with the platform exports above, so they are shown here for reference only and are not used in the Results at a Glance table.
-
-<table><tr><td align="center" valign="top" width="50%"><sub><b>Designed stats graphic: 5.39K clicks, 467K impressions, 114.94 conversions, $2.08 avg CPC (not an export)</b></sub><br/><img src="images/other/google-ads-stats-graphic.jpeg" alt="Designed stats graphic: 5.39K clicks, 467K impressions, 114.94 conversions, $2.08 avg CPC (not an export)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Designed results graphic with the same figures (not an export)</b></sub><br/><img src="images/other/google-ads-results-graphic.jpeg" alt="Designed results graphic with the same figures (not an export)" width="100%"/></td></tr></table>
-
-<table><tr><td align="center" valign="top" width="50%"><sub><b>Typed Performance Max-10 summary: CA$2k spend, 1.1k clicks, 201k impressions, 20 conversions (typed table, does not reconcile)</b></sub><br/><img src="images/other/performance-max-10-summary-table.jpeg" alt="Typed Performance Max-10 summary: CA$2k spend, 1.1k clicks, 201k impressions, 20 conversions (typed table, does not reconcile)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Typed PMax-10 metrics: CTR 2.65%, CPC CA$1.92, 20 conversions, 79.8% optimization score (typed table, does not reconcile)</b></sub><br/><img src="images/other/performance-max-10-metrics-table.jpeg" alt="Typed PMax-10 metrics: CTR 2.65%, CPC CA$1.92, 20 conversions, 79.8% optimization score (typed table, does not reconcile)" width="100%"/></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Bonfire Restaurant Meta Ads dashboard, May 31 to Sep 10, 2026 (different brand, designed; headline and table spend do not match)</b></sub><br/><img src="images/other/bonfire-restaurant-meta-ads-dashboard.jpeg" alt="Bonfire Restaurant Meta Ads dashboard, May 31 to Sep 10, 2026 (different brand, designed; headline and table spend do not match)" width="100%"/></td><td></td></tr></table>
 
