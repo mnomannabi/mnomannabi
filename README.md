@@ -40,15 +40,15 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 
 | Client | Platform | Period | Key results | Screenshots |
 |---|---|---|---|---|
-| Pest Troopers | Meta Ads (CA$) | Jan 1 to Sep 16, 2026 | $824.81 spend, 45,038 impressions, 22,486 reach; top campaign: 19 conversations at $11.61 | [Section 1](#1-pest-troopers) |
-| Pest Troopers | Meta Ads, top campaign | Sep 2026 | 15 conversations at $9.92 each, $148.74 spent | [Section 1](#1-pest-troopers) |
-| Pest Troopers | Google Ads (CA$) | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section 1](#1-pest-troopers) |
-| Pest Troopers | Google Local Services | 2026 | Lead inbox by job type, location and lead date (customer details blurred) | [Section 1](#1-pest-troopers) |
-| NutraWorld | Meta Ads (PKR) | Jan 1 to Oct 6, 2026 | Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 120,102 link clicks | [Section C](#c-paid-media-results) |
-| NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-paid-media-results) |
-| Veritas Consulting Services | Meta Ads account | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-paid-media-results) |
+| Pest Troopers | Meta Ads (CA$) | Jan 1 to Sep 16, 2026 | $824.81 spend, 45,038 impressions, 22,486 reach; top campaign: 19 conversations at $11.61 | [Section C](#c-meta-ads-results) |
+| Pest Troopers | Meta Ads, top campaign | Sep 2026 | 15 conversations at $9.92 each, $148.74 spent | [Section C](#c-meta-ads-results) |
+| Pest Troopers | Google Ads (CA$) | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section D](#d-google-ads-results) |
+| Pest Troopers | Google Local Services | 2026 | Lead inbox by job type, location and lead date (customer details blurred) | [Section D](#d-google-ads-results) |
+| NutraWorld | Meta Ads (PKR) | Jan 1 to Oct 6, 2026 | Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 120,102 link clicks | [Section C](#c-meta-ads-results) |
+| NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-meta-ads-results) |
+| Veritas Consulting Services | Meta Ads account | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-meta-ads-results) |
 
-Screenshot count: 17 unique screens are in this repo. Duplicate captures were removed, and the designed graphics and unverified tables are excluded until their source exports are provided.
+Meta Ads screenshots are in Section C and Google Ads screenshots are in Section D. Screenshot count: 17 unique screens are in this repo. Duplicate captures were removed, and the designed graphics and unverified tables are excluded until their source exports are provided.
 
 ### A. Detailed Projects & Client Accounts
 
@@ -64,22 +64,7 @@ Screenshot count: 17 unique screens are in this repo. Duplicate captures were re
 
 **Results (screenshots below)**
 
-- **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
-- **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent.
-- **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
-- **Google Local Services:** lead inbox with job type, location, lead type, charge status and lead dates. Customer names and phone numbers are blurred.
-
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/><br/><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/><br/><sub><b>Google Ads summary, July 2026</b></sub></td></tr></table>
-
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-top-campaign-snapshot-sep-2026.jpeg" alt="Meta Ads top campaign snapshot, Sep 2026" width="100%"/><br/><sub><b>Meta Ads top campaign snapshot, Sep 2026</b></sub></td></tr></table>
-
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-03.jpeg" alt="Google Local Services lead inbox (1 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox (1 of 3, customer info blurred)</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-15.jpeg" alt="Google Local Services leads (2 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services leads (2 of 3, customer info blurred)</b></sub></td></tr></table>
-
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-08.jpeg" alt="Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)</b></sub></td><td></td></tr></table>
-
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/><br/><sub><b>Google Local Services lead details (customer info blurred)</b></sub></td></tr></table>
-
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/><br/><sub><b>Google Local Services leads by job type</b></sub></td></tr></table>
+Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local Services results are in [Section D](#d-google-ads-results).
 
 #### 2. 4K Pest Control
 **Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
@@ -165,7 +150,17 @@ Screenshot count: 17 unique screens are in this repo. Duplicate captures were re
 | 25 | Tech Bridge Consultancy | [techbridgeconsultancy.com](https://techbridgeconsultancy.com/) |
 | 26 | 14K Business Solutions | [14kbsol.com](https://14kbsol.com/) |
 
-### C. Paid Media Results
+### C. Meta Ads Results
+
+#### Pest Troopers (Meta Ads, CA$)
+**Website:** [pesttroopers.ca](https://pesttroopers.ca/)
+
+- **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
+- **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent.
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/><br/><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/><br/><sub><b>Google Ads summary, July 2026</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-top-campaign-snapshot-sep-2026.jpeg" alt="Meta Ads top campaign snapshot, Sep 2026" width="100%"/><br/><sub><b>Meta Ads top campaign snapshot, Sep 2026</b></sub></td></tr></table>
 
 #### NutraWorld (Meta Ads, PKR)
 **Website:** [nutraworld.pk](https://nutraworld.pk/)
@@ -188,6 +183,22 @@ Screenshot count: 17 unique screens are in this repo. Duplicate captures were re
 <table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-5.jpeg" alt="Campaign list 5 of 7" width="100%"/><br/><sub><b>Campaign list 5 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-6.jpeg" alt="Campaign list 6 of 7" width="100%"/><br/><sub><b>Campaign list 6 of 7</b></sub></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-7.jpeg" alt="Campaign list 7 of 7" width="100%"/><br/><sub><b>Campaign list 7 of 7</b></sub></td><td></td></tr></table>
+
+### D. Google Ads Results
+
+#### Pest Troopers (Google Ads and Local Services Ads, CA$)
+**Website:** [pesttroopers.ca](https://pesttroopers.ca/)
+
+- **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
+- **Google Local Services:** lead inbox with job type, location, lead type, charge status and lead dates. Customer names and phone numbers are blurred.
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-03.jpeg" alt="Google Local Services lead inbox (1 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox (1 of 3, customer info blurred)</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-15.jpeg" alt="Google Local Services leads (2 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services leads (2 of 3, customer info blurred)</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-08.jpeg" alt="Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)</b></sub></td><td></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/><br/><sub><b>Google Local Services lead details (customer info blurred)</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/><br/><sub><b>Google Local Services leads by job type</b></sub></td></tr></table>
 
 ## Experience
 
