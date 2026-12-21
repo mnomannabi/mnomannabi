@@ -74,6 +74,11 @@ Meta Ads screenshots are in Section C and Google Ads screenshots are in Section 
 
 **Results (screenshots below)**
 
+- **Meta Ads, Jan 1 to Sep 16, 2026:** $824.81 spent, 45,038 impressions, 22,486 reach across 6 campaigns
+- **Meta Ads, Aug 11 to Sep 11, 2026:** $752.97 spent, 40,816 impressions, 20,907 reach
+- **Google Ads Performance Max, Jul 3 to 6, 2026:** CA$25.16 cost, 24 clicks, 1,217 impressions, 1.97% CTR, CA$1.05 average CPC, 0 conversions
+- **Google Business Profile:** 0 leads in the previous 7 days, 13 job types enabled
+
 Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local Services results are in [Section D](#d-google-ads-results).
 
 #### 2. 4K Pest Control
@@ -184,7 +189,9 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 **Website:** [pesttroopers.ca](https://pesttroopers.ca/)
 
 - **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
-- **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent.
+- **Meta Ads, top campaign, Jan 1 to Sep 16, 2026:** 19 messaging conversations at $11.61 each, $220.58 spent, 10,540 impressions, 5,862 reach
+- **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent, 6,318 impressions, 3,653 reach
+- **Meta Ads, Aug 11 to Sep 11, 2026:** $752.97 total spend across 6 campaigns, 40,816 impressions, 20,907 reach; 2 campaigns had messaging results (15 and 14 conversations), and the other campaigns were off
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub><br/><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Ads summary, July 2026</b></sub><br/><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/></td></tr></table>
 
@@ -219,7 +226,8 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 #### Pest Troopers (Google Ads and Local Services Ads)
 **Website:** [pesttroopers.ca](https://pesttroopers.ca/)
 
-- **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
+- **Google Ads, Jul 3 to Jul 6, 2026:** CA$25.16 cost, 24 clicks, 1.22K impressions, 1.97% CTR, CA$1.05 average CPC, 0 conversions in that window
+- **Google Ads campaign settings:** Performance Max, CA$8.00 daily budget, optimization score 90.1%, asset group status Eligible
 - **Google Local Services:** lead inbox with job type, location, lead type, charge status and lead dates. Customer names and phone numbers are blurred.
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead inbox (1 of 3, customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-blurred-03.jpeg" alt="Google Local Services lead inbox (1 of 3, customer info blurred)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads (2 of 3, customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-blurred-15.jpeg" alt="Google Local Services leads (2 of 3, customer info blurred)" width="100%"/></td></tr></table>
