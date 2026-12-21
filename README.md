@@ -162,6 +162,19 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/nutraworld/meta-ads-jan-oct-2026.jpeg" alt="NutraWorld Meta Ads, Jan to Oct 2026" width="100%"/><br/><sub><b>NutraWorld Meta Ads, Jan to Oct 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/nutraworld/meta-ads-sep-2026.jpeg" alt="NutraWorld Meta Ads, September 2026" width="100%"/><br/><sub><b>NutraWorld Meta Ads, September 2026</b></sub></td></tr></table>
 
+#### Veritas Consulting Services (Meta Ads account)
+
+- Campaign lists from one Meta Ads account, 13 Sep 2023 to 13 Oct 2026, showing 101 campaigns with delivery, spend, results and CPA columns.
+- The account runs campaigns for several business types (for example dentists, doctors, architects, psychologists, and study-abroad programs). The screenshots are not attributed to Veritas alone, and no account total is claimed.
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-1.jpeg" alt="Campaign list 1 of 7" width="100%"/><br/><sub><b>Campaign list 1 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-2.jpeg" alt="Campaign list 2 of 7" width="100%"/><br/><sub><b>Campaign list 2 of 7</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-3.jpeg" alt="Campaign list 3 of 7" width="100%"/><br/><sub><b>Campaign list 3 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-4.jpeg" alt="Campaign list 4 of 7" width="100%"/><br/><sub><b>Campaign list 4 of 7</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-5.jpeg" alt="Campaign list 5 of 7" width="100%"/><br/><sub><b>Campaign list 5 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-6.jpeg" alt="Campaign list 6 of 7" width="100%"/><br/><sub><b>Campaign list 6 of 7</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-7.jpeg" alt="Campaign list 7 of 7" width="100%"/><br/><sub><b>Campaign list 7 of 7</b></sub></td><td></td></tr></table>
+
 ## Experience
 
 | Role | Company | Dates | Location |
