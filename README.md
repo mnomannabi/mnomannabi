@@ -232,7 +232,7 @@ These are designed graphics and typed tables, not Ads Manager exports. Their fig
 
 | Role | Company | Dates | Location |
 |---|---|---|---|
-| Digital Marketing Specialist | Pinnacloid | Oct 2026 – Present | Lahore, Pakistan · On-site |
+| Digital Marketing Executive | Pinnacloid | Oct 2026 – Present | Lahore, Pakistan · On-site |
 | Digital Marketing Executive | Tech Bridge Consultancy | Aug 2024 – Nov 2026 | Lahore, Pakistan |
 | Digital Marketing Executive | 14k Business Solutions LLC | Jul 2024 – May 2025 | United States · Remote |
 | SEO & Digital Marketing Executive | Sysvoy | Jan 2024 – Aug 2024 | Lahore, Pakistan |
