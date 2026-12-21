@@ -233,6 +233,10 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 #### 4K Pest Control (Local Services Ads)
 **Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
 
+- **Performance Max-10, Jul 3 to Jul 29, 2026:** 1.1K clicks, 201K impressions, $2K cost, 0.80% actual ROAS, 79.8% optimization score
+- **Conversion goals (Leads tab):** 7 results in Group 1 (5 contacts, 2 phone call leads), 13 results in Group 2 (12 lead form submissions, 1 lead from messages), 0 qualified leads in Group 3
+- **Local Services Ads, May to Aug 2026:** Lead inbox by job type, location, lead type, charge status and lead dates (customer details blurred)
+
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead inbox (customer info blurred)</b></sub><br/><img src="images/4k-pest-control/google-local-services-leads-customer-blurred.jpeg" alt="Google Local Services lead inbox, customer info blurred" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads by job type</b></sub><br/><img src="images/4k-pest-control/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Designed stats graphic: 5.39K clicks, 467K impressions, 114.94 conversions, $2.08 avg CPC (not an export)</b></sub><br/><img src="images/4k-pest-control/google-ads-stats-graphic.jpeg" alt="Designed stats graphic: 5.39K clicks, 467K impressions, 114.94 conversions, $2.08 avg CPC (not an export)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Designed results graphic with the same figures (not an export)</b></sub><br/><img src="images/4k-pest-control/google-ads-results-graphic.jpeg" alt="Designed results graphic with the same figures (not an export)" width="100%"/></td></tr></table>
