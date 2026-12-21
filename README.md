@@ -315,8 +315,9 @@ Led paid media and full-funnel performance marketing for international clients a
 
 I'm open to international freelance projects, remote opportunities, and full-time positions.
 
+- **Professional Email:** noman.7kc@gmail.com
 - **LinkedIn:** [Muhammad Noman](https://www.linkedin.com/in/muhammad-nomann/)
-- **GitHub:** [mnomannabi](https://github.com/mnomannabi)
+- **Portfolio:** [github.com/mnomannabi](https://github.com/mnomannabi)
 
 ---
 
