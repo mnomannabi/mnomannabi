@@ -238,6 +238,12 @@ Local Services Ads results are in [Section D](#d-google-ads-results).
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads by job type</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/></td></tr></table>
 
+#### Pest Troopers: Additional Lead Inbox Screenshots (customer details blurred)
+
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads, Sep 16 and earlier (customer details blurred)</b></sub><br/><img src="images/pest-troopers/leads-sep-16-customer-blurred.jpg" alt="Google Local Services leads, Sep 16 and earlier (customer details blurred)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads, Sep 10 and earlier (customer details blurred)</b></sub><br/><img src="images/pest-troopers/leads-sep-10-customer-blurred.jpg" alt="Google Local Services leads, Sep 10 and earlier (customer details blurred)" width="100%"/></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads, Jun to Aug 2026 (customer details blurred)</b></sub><br/><img src="images/pest-troopers/leads-jun-aug-customer-blurred.jpg" alt="Google Local Services leads, Jun to Aug 2026 (customer details blurred)" width="100%"/></td><td></td></tr></table>
+
 #### 4K Pest Control (Local Services Ads)
 **Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
 
