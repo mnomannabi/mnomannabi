@@ -46,6 +46,7 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | Pest Troopers | Meta Ads, top campaign | Sep 2026 | 15 conversations at $9.92 each, $148.74 spent | [Section C](#c-meta-ads-results) |
 | Pest Troopers | Google Ads | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section D](#d-google-ads-results) |
 | Pest Troopers | Google Local Services | 2026 | Lead inbox by job type, location and lead date (customer details blurred) | [Section D](#d-google-ads-results) |
+| 4K Pest Control | Google Local Services | May to Jun 2026 | Lead inbox by job type, location and charge status (customer details blurred) | [Section D](#d-google-ads-results) |
 | NutraWorld | Meta Ads (PKR) | Jan 1 to Oct 6, 2026 | Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 120,102 link clicks | [Section C](#c-meta-ads-results) |
 | NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-meta-ads-results) |
 | Veritas Consulting Services | Meta Ads account (multi-business) | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-meta-ads-results) |
@@ -76,6 +77,10 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 - Google Business Profile
 - Address update and local SEO
 - Cloudflare and campaign inbox troubleshooting
+
+**Results (screenshots below)**
+
+Local Services Ads results are in [Section D](#d-google-ads-results).
 
 #### 3. GTA Pest Solutions
 
@@ -217,6 +222,11 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead details (customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads by job type</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/></td></tr></table>
+
+#### 4K Pest Control (Local Services Ads)
+**Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
+
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead inbox (customer info blurred)</b></sub><br/><img src="images/4k-pest-control/google-local-services-leads-customer-blurred.jpeg" alt="Google Local Services lead inbox, customer info blurred" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads by job type</b></sub><br/><img src="images/4k-pest-control/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/></td></tr></table>
 
 ### E. Other Materials (not platform exports)
 
