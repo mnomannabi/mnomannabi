@@ -158,9 +158,9 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 - **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
 - **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent.
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/><br/><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/><br/><sub><b>Google Ads summary, July 2026</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub><br/><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Ads summary, July 2026</b></sub><br/><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-top-campaign-snapshot-sep-2026.jpeg" alt="Meta Ads top campaign snapshot, Sep 2026" width="100%"/><br/><sub><b>Meta Ads top campaign snapshot, Sep 2026</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Meta Ads top campaign snapshot, Sep 2026</b></sub><br/><img src="images/pest-troopers/meta-ads-top-campaign-snapshot-sep-2026.jpeg" alt="Meta Ads top campaign snapshot, Sep 2026" width="100%"/></td></tr></table>
 
 #### NutraWorld (Meta Ads, PKR)
 **Website:** [nutraworld.pk](https://nutraworld.pk/)
@@ -169,20 +169,20 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 - **Sep 1 to Sep 30, 2026:** the top active campaign, "New Sale | Catalog 11/6/26," spent Rs 70,028.24 for 35 purchases at Rs 2,000.81 each, with 92,800 impressions and 2,649 link clicks (2.85% link CTR).
 - Also active in September: "Nutra Multiple Products - 24.9.26," which spent Rs 37,785.35 for 20 purchases at Rs 1,889.27 each.
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/nutraworld/meta-ads-jan-oct-2026.jpeg" alt="NutraWorld Meta Ads, Jan to Oct 2026" width="100%"/><br/><sub><b>NutraWorld Meta Ads, Jan to Oct 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/nutraworld/meta-ads-sep-2026.jpeg" alt="NutraWorld Meta Ads, September 2026" width="100%"/><br/><sub><b>NutraWorld Meta Ads, September 2026</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>NutraWorld Meta Ads, Jan to Oct 2026</b></sub><br/><img src="images/nutraworld/meta-ads-jan-oct-2026.jpeg" alt="NutraWorld Meta Ads, Jan to Oct 2026" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>NutraWorld Meta Ads, September 2026</b></sub><br/><img src="images/nutraworld/meta-ads-sep-2026.jpeg" alt="NutraWorld Meta Ads, September 2026" width="100%"/></td></tr></table>
 
 #### Veritas Consulting Services (Meta Ads account)
 
 - Campaign lists from one Meta Ads account, 13 Sep 2023 to 13 Oct 2026, showing 101 campaigns with delivery, spend, results and CPA columns.
 - The account runs campaigns for several business types (for example dentists, doctors, architects, psychologists, and study-abroad programs). The screenshots are not attributed to Veritas alone, and no account total is claimed.
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-1.jpeg" alt="Campaign list 1 of 7" width="100%"/><br/><sub><b>Campaign list 1 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-2.jpeg" alt="Campaign list 2 of 7" width="100%"/><br/><sub><b>Campaign list 2 of 7</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Campaign list 1 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-1.jpeg" alt="Campaign list 1 of 7" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Campaign list 2 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-2.jpeg" alt="Campaign list 2 of 7" width="100%"/></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-3.jpeg" alt="Campaign list 3 of 7" width="100%"/><br/><sub><b>Campaign list 3 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-4.jpeg" alt="Campaign list 4 of 7" width="100%"/><br/><sub><b>Campaign list 4 of 7</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Campaign list 3 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-3.jpeg" alt="Campaign list 3 of 7" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Campaign list 4 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-4.jpeg" alt="Campaign list 4 of 7" width="100%"/></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-5.jpeg" alt="Campaign list 5 of 7" width="100%"/><br/><sub><b>Campaign list 5 of 7</b></sub></td><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-6.jpeg" alt="Campaign list 6 of 7" width="100%"/><br/><sub><b>Campaign list 6 of 7</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Campaign list 5 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-5.jpeg" alt="Campaign list 5 of 7" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Campaign list 6 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-6.jpeg" alt="Campaign list 6 of 7" width="100%"/></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/veritas/meta-ads-campaign-list-7.jpeg" alt="Campaign list 7 of 7" width="100%"/><br/><sub><b>Campaign list 7 of 7</b></sub></td><td></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Campaign list 7 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-7.jpeg" alt="Campaign list 7 of 7" width="100%"/></td><td></td></tr></table>
 
 ### D. Google Ads Results
 
@@ -192,13 +192,13 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 - **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
 - **Google Local Services:** lead inbox with job type, location, lead type, charge status and lead dates. Customer names and phone numbers are blurred.
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-03.jpeg" alt="Google Local Services lead inbox (1 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox (1 of 3, customer info blurred)</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-15.jpeg" alt="Google Local Services leads (2 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services leads (2 of 3, customer info blurred)</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead inbox (1 of 3, customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-blurred-03.jpeg" alt="Google Local Services lead inbox (1 of 3, customer info blurred)" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads (2 of 3, customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-blurred-15.jpeg" alt="Google Local Services leads (2 of 3, customer info blurred)" width="100%"/></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-blurred-08.jpeg" alt="Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)" width="100%"/><br/><sub><b>Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)</b></sub></td><td></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-blurred-08.jpeg" alt="Google Local Services lead inbox, scrolled (3 of 3, customer info blurred)" width="100%"/></td><td></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/><br/><sub><b>Google Local Services lead details (customer info blurred)</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services lead details (customer info blurred)</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/></td></tr></table>
 
-<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/><br/><sub><b>Google Local Services leads by job type</b></sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="50%"><sub><b>Google Local Services leads by job type</b></sub><br/><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/></td></tr></table>
 
 ## Experience
 
