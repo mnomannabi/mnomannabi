@@ -53,11 +53,13 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 - **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
 - **Meta Ads, top campaign snapshot (Sep 11, 2026):** 15 messaging conversations at $9.92 each, $148.74 spent.
 - **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
-- **Google Local Services:** lead inbox with job type, location, lead type and charge status (customer details removed).
+- **Google Local Services:** lead inbox with job type, location, lead type, charge status and lead dates. Customer names and phone numbers are blurred.
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/><br/><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/><br/><sub><b>Google Ads summary, July 2026</b></sub></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-top-campaign-snapshot-sep-2026.jpeg" alt="Meta Ads top campaign snapshot, Sep 2026" width="100%"/><br/><sub><b>Meta Ads top campaign snapshot, Sep 2026</b></sub></td></tr></table>
+
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-detail-blurred.jpeg" alt="Google Local Services lead details, customer info blurred" width="100%"/><br/><sub><b>Google Local Services lead details (customer info blurred)</b></sub></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/><br/><sub><b>Google Local Services leads by job type</b></sub></td></tr></table>
 
