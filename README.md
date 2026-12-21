@@ -36,6 +36,20 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 
 ## Project Portfolio
 
+### Results at a Glance
+
+| Client | Platform | Period | Key results | Screenshots |
+|---|---|---|---|---|
+| Pest Troopers | Meta Ads (CA$) | Jan 1 to Sep 16, 2026 | $824.81 spend, 45,038 impressions, 22,486 reach; top campaign: 19 conversations at $11.61 | [Section 1](#1-pest-troopers) |
+| Pest Troopers | Meta Ads, top campaign | Sep 2026 | 15 conversations at $9.92 each, $148.74 spent | [Section 1](#1-pest-troopers) |
+| Pest Troopers | Google Ads (CA$) | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section 1](#1-pest-troopers) |
+| Pest Troopers | Google Local Services | 2026 | Lead inbox by job type, location and lead date (customer details blurred) | [Section 1](#1-pest-troopers) |
+| NutraWorld | Meta Ads (PKR) | Jan 1 to Oct 6, 2026 | Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 120,102 link clicks | [Section C](#c-paid-media-results) |
+| NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-paid-media-results) |
+| Veritas Consulting Services | Meta Ads account | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-paid-media-results) |
+
+Screenshot count: 17 unique screens are in this repo. Duplicate captures were removed, and the designed graphics and unverified tables are excluded until their source exports are provided.
+
 ### A. Detailed Projects & Client Accounts
 
 #### 1. Pest Troopers
