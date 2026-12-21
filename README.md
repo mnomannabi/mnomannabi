@@ -54,11 +54,9 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 - **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
 - **Google Local Services:** lead inbox with job type, location, lead type and charge status (customer details removed).
 
-![Meta Ads campaigns, Jan to Sep 2026](images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg)
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/meta-ads-campaigns-jan-sep-2026.jpeg" alt="Meta Ads campaigns, Jan to Sep 2026" width="100%"/><br/><sub><b>Meta Ads campaigns, Jan to Sep 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-ads-summary-jul-2026.jpeg" alt="Google Ads summary, July 2026" width="100%"/><br/><sub><b>Google Ads summary, July 2026</b></sub></td></tr></table>
 
-![Google Ads summary, July 2026](images/pest-troopers/google-ads-summary-jul-2026.jpeg)
-
-![Google Local Services leads by job type](images/pest-troopers/google-local-services-leads-by-job-type.jpeg)
+<table><tr><td align="center" valign="top" width="50%"><img src="images/pest-troopers/google-local-services-leads-by-job-type.jpeg" alt="Google Local Services leads by job type" width="100%"/><br/><sub><b>Google Local Services leads by job type</b></sub></td></tr></table>
 
 #### 2. 4K Pest Control
 **Website:** [4kpestcontrol.ca](https://4kpestcontrol.ca/)
@@ -153,9 +151,7 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 - **Sep 1 to Sep 30, 2026:** the top active campaign, "New Sale | Catalog 11/6/26," spent Rs 70,028.24 for 35 purchases at Rs 2,000.81 each, with 92,800 impressions and 2,649 link clicks (2.85% link CTR).
 - Also active in September: "Nutra Multiple Products - 24.9.26," which spent Rs 37,785.35 for 20 purchases at Rs 1,889.27 each.
 
-![NutraWorld Meta Ads, Jan to Oct 2026](images/nutraworld/meta-ads-jan-oct-2026.jpeg)
-
-![NutraWorld Meta Ads, September 2026](images/nutraworld/meta-ads-sep-2026.jpeg)
+<table><tr><td align="center" valign="top" width="50%"><img src="images/nutraworld/meta-ads-jan-oct-2026.jpeg" alt="NutraWorld Meta Ads, Jan to Oct 2026" width="100%"/><br/><sub><b>NutraWorld Meta Ads, Jan to Oct 2026</b></sub></td><td align="center" valign="top" width="50%"><img src="images/nutraworld/meta-ads-sep-2026.jpeg" alt="NutraWorld Meta Ads, September 2026" width="100%"/><br/><sub><b>NutraWorld Meta Ads, September 2026</b></sub></td></tr></table>
 
 ## Experience
 
