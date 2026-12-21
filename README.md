@@ -144,6 +144,19 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | 25 | Tech Bridge Consultancy | [techbridgeconsultancy.com](https://techbridgeconsultancy.com/) |
 | 26 | 14K Business Solutions | [14kbsol.com](https://14kbsol.com/) |
 
+### C. Paid Media Results
+
+#### NutraWorld (Meta Ads, PKR)
+**Website:** [nutraworld.pk](https://nutraworld.pk/)
+
+- **Jan 1 to Oct 6, 2026 (50 campaigns):** Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 10,886,010 impressions, 120,102 link clicks, 77,612 landing page views.
+- **Sep 1 to Sep 30, 2026:** the top active campaign, "New Sale | Catalog 11/6/26," spent Rs 70,028.24 for 35 purchases at Rs 2,000.81 each, with 92,800 impressions and 2,649 link clicks (2.85% link CTR).
+- Also active in September: "Nutra Multiple Products - 24.9.26," which spent Rs 37,785.35 for 20 purchases at Rs 1,889.27 each.
+
+![NutraWorld Meta Ads, Jan to Oct 2026](images/nutraworld/meta-ads-jan-oct-2026.jpeg)
+
+![NutraWorld Meta Ads, September 2026](images/nutraworld/meta-ads-sep-2026.jpeg)
+
 ## Experience
 
 | Role | Company | Dates | Location |
