@@ -1,7 +1,7 @@
 # Muhammad Noman
 ### Performance Marketing Specialist | Digital Marketing Expert
 
-I'm a Digital Marketing & Performance Marketing Specialist with 5+ years of experience helping businesses grow through Google Ads, Meta Ads, SEO, and data-driven marketing strategies.
+I'm a Digital Marketing & Performance Marketing Specialist with nearly 5 years of experience helping businesses grow through Google Ads, Meta Ads, SEO, and data-driven marketing strategies.
 
 I specialize in paid advertising, lead generation, conversion optimization, campaign analytics, and business growth.
 
@@ -46,7 +46,7 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 | Pest Troopers | Google Local Services | 2026 | Lead inbox by job type, location and lead date (customer details blurred) | [Section D](#d-google-ads-results) |
 | NutraWorld | Meta Ads (PKR) | Jan 1 to Oct 6, 2026 | Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 120,102 link clicks | [Section C](#c-meta-ads-results) |
 | NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-meta-ads-results) |
-| Veritas Consulting Services | Meta Ads account | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-meta-ads-results) |
+| Veritas Consulting Services | Meta Ads account (multi-business) | Sep 2023 to Oct 2026 | 101 campaigns across several business types; no account total claimed | [Section C](#c-meta-ads-results) |
 
 Meta Ads screenshots are in Section C and Google Ads screenshots are in Section D. Screenshot count: 18 platform screens are in the Meta and Google sections, plus 5 materials in Section E. Duplicate captures were removed. Designed graphics and typed tables are shown separately in Section E and are not counted in the results above.
 
@@ -173,10 +173,10 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>NutraWorld Meta Ads, Jan to Oct 2026</b></sub><br/><img src="images/nutraworld/meta-ads-jan-oct-2026.jpeg" alt="NutraWorld Meta Ads, Jan to Oct 2026" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>NutraWorld Meta Ads, September 2026</b></sub><br/><img src="images/nutraworld/meta-ads-sep-2026.jpeg" alt="NutraWorld Meta Ads, September 2026" width="100%"/></td></tr></table>
 
-#### Veritas Consulting Services (Meta Ads account)
+#### Veritas Consulting Services (multi-business Meta Ads account)
 
 - Campaign lists from one Meta Ads account, 13 Sep 2023 to 13 Oct 2026, showing 101 campaigns with delivery, spend, results and CPA columns.
-- The account runs campaigns for several business types (for example dentists, doctors, architects, psychologists, and study-abroad programs). The screenshots are not attributed to Veritas alone, and no account total is claimed.
+- The account runs campaigns for several business types (for example dentists, doctors, architects, psychologists, and study-abroad programs). The screenshots show the full account, so no account-level total is claimed for Veritas alone.
 
 <table><tr><td align="center" valign="top" width="50%"><sub><b>Campaign list 1 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-1.jpeg" alt="Campaign list 1 of 7" width="100%"/></td><td align="center" valign="top" width="50%"><sub><b>Campaign list 2 of 7</b></sub><br/><img src="images/veritas/meta-ads-campaign-list-2.jpeg" alt="Campaign list 2 of 7" width="100%"/></td></tr></table>
 
@@ -255,9 +255,9 @@ Led paid media and full-funnel performance marketing for international clients a
 | AI Career Accelerator Certification | Coursera | Sep 2025 |
 | Marketing Analytics and Measurement | Coursera | Sep 2025 |
 | WordPress | PNY Trainings | January 2024 |
-| UI/UX | PNY Trainings |January 2025 |
+| UI/UX | PNY Trainings | January 2025 |
 | Digital Marketing | Corvit Systems |January 2020 |
-| Seo Search engine optimization | Corvit Systems | April 2020 |
+| Search Engine Optimization (SEO) | Corvit Systems | April 2020 |
 | Google Certifications | Google | January 2022 |
 
 ---
