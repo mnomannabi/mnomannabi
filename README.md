@@ -1,5 +1,12 @@
 # Muhammad Noman
-### Performance Marketing Specialist | Digital Marketing Expert
+
+**Performance Marketing Specialist | Digital Marketing Expert**
+
+@mnomannabi
+
+---
+
+## About
 
 I'm a Digital Marketing & Performance Marketing Specialist with nearly 5 years of experience helping businesses grow through Google Ads, Meta Ads, SEO, and data-driven marketing strategies.
 
