@@ -40,9 +40,9 @@ I'm passionate about leveraging marketing technology, AI-powered tools, automati
 
 | Client | Platform | Period | Key results | Screenshots |
 |---|---|---|---|---|
-| Pest Troopers | Meta Ads (CA$) | Jan 1 to Sep 16, 2026 | $824.81 spend, 45,038 impressions, 22,486 reach; top campaign: 19 conversations at $11.61 | [Section C](#c-meta-ads-results) |
+| Pest Troopers | Meta Ads | Jan 1 to Sep 16, 2026 | $824.81 spend, 45,038 impressions, 22,486 reach; top campaign: 19 conversations at $11.61 | [Section C](#c-meta-ads-results) |
 | Pest Troopers | Meta Ads, top campaign | Sep 2026 | 15 conversations at $9.92 each, $148.74 spent | [Section C](#c-meta-ads-results) |
-| Pest Troopers | Google Ads (CA$) | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section D](#d-google-ads-results) |
+| Pest Troopers | Google Ads | Jul 3 to Jul 6, 2026 | 24 clicks, 1.22K impressions, $1.05 avg CPC | [Section D](#d-google-ads-results) |
 | Pest Troopers | Google Local Services | 2026 | Lead inbox by job type, location and lead date (customer details blurred) | [Section D](#d-google-ads-results) |
 | NutraWorld | Meta Ads (PKR) | Jan 1 to Oct 6, 2026 | Rs 2,857,196.80 spent, 1,663 purchases at Rs 1,718.10 each, 120,102 link clicks | [Section C](#c-meta-ads-results) |
 | NutraWorld | Meta Ads, top campaign | Sep 2026 | "New Sale \| Catalog": 35 purchases at Rs 2,000.81 each, 2.85% link CTR | [Section C](#c-meta-ads-results) |
@@ -152,7 +152,7 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 
 ### C. Meta Ads Results
 
-#### Pest Troopers (Meta Ads, CA$)
+#### Pest Troopers (Meta Ads)
 **Website:** [pesttroopers.ca](https://pesttroopers.ca/)
 
 - **Meta Ads, Jan 1 to Sep 16, 2026:** six campaigns, $824.81 total spend, 45,038 impressions, 22,486 reach. The top campaign reached 19 messaging conversations at $11.61 each, but its status shows a payment error, so it was not running at the time of capture.
@@ -188,7 +188,7 @@ Meta Ads results are in [Section C](#c-meta-ads-results). Google Ads and Local S
 
 ### D. Google Ads Results
 
-#### Pest Troopers (Google Ads and Local Services Ads, CA$)
+#### Pest Troopers (Google Ads and Local Services Ads)
 **Website:** [pesttroopers.ca](https://pesttroopers.ca/)
 
 - **Google Ads, Jul 3 to Jul 6, 2026:** 24 clicks, 1.22K impressions, $1.05 average CPC, 0 conversions in that window.
